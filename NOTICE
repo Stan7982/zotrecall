@@ -1,0 +1,16 @@
+Annotation Flashcards — MIT
+
+ts-fsrs 5.4.2 — MIT, Copyright (c) 2022-2026 open-spaced-repetition contributors.
+Distributed unmodified under addon/vendor; full license and provenance included.
+Runtime obtained from LuoRory/zotero-review-tab at
+bbd1fe0eb23b8d0ec1a927181c2416c53dccceb2.
+Review Tab — MIT, Copyright (c) 2026 Review Tab contributors.
+The original version referenced the custom tab hook pattern; full MIT text is
+included as addon/REVIEW-TAB-LICENSE. No original note-writing persistence,
+source SQL queries or document-session scheduling code is included.
+
+Official Zotero Make It Red sample was inspected to understand lifecycle APIs.
+It has no standalone LICENSE file at the inspected commit; Zotero's default
+source license is AGPL-3.0. No substantial implementation was copied from it.
+The community windingwind/zotero-plugin-template is AGPL-3.0 and was inspected,
+not copied. This implementation uses the same documented bootstrap entry points.

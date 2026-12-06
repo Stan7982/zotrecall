@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "ZotRecall",
+  "version": "0.4.1",
+  "description": "Read-only PDF annotation flashcards with independent local FSRS history.",
+  "author": "Annotation Flashcards contributors",
+  "applications": {
+    "zotero": {
+      "id": "annotation-flashcards@local.zotero",
+      "strict_min_version": "7.0",
+      "strict_max_version": "10.*",
+      "update_url": "https://example.invalid/annotation-flashcards/updates.json"
+    }
+  }
+}

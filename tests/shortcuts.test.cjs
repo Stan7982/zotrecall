@@ -1,0 +1,5 @@
+const {test}=require('node:test'),a=require('node:assert/strict');
+const {action}=require('../addon/shortcuts.js');
+const ready={hasCard:true,shown:false,canRate:true};
+test('space reveals only the front; 1–4 rate only revealed due cards',()=>{a.equal(action({key:' '},ready),'reveal');for(let rating=1;rating<=4;rating++){a.equal(action({key:String(rating)},ready),null);a.equal(action({key:String(rating)},{...ready,shown:true}),rating);}a.equal(action({key:' '},{...ready,shown:true}),null);a.equal(action({key:'3'},{...ready,shown:true,canRate:false}),null);});
+test('typing, held keys, IME, modifier shortcuts and pending saves never rate',()=>{for(const guard of ['repeat','isComposing','ctrlKey','metaKey','altKey','shiftKey'])a.equal(action({key:'3',[guard]:true},{...ready,shown:true}),null);for(const guard of ['editable','pending'])a.equal(action({key:'3'},{...ready,shown:true,[guard]:true}),null);a.equal(action({key:' '},{...ready,hasCard:false}),null);a.equal(action({key:'Escape'},ready),'close');});

@@ -1,0 +1,5 @@
+# Keep source checkouts consistent across Windows and other platforms.
+* text=auto eol=lf
+
+# The vendored runtime is checked against the upstream byte-for-byte SHA-256.
+addon/vendor/ts-fsrs-5.4.2.umd.js -text
